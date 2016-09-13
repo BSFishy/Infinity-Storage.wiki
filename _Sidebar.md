@@ -1,2 +1,2 @@
 Current Features:
-* Channels
+* [Channels](https://github.com/LousyLynx/Infinity-Storage/wiki/Channels)
