@@ -1,4 +1,4 @@
-[Home](https://github.com/LousyLynx/Infinity-Storage/wiki)
+### [Home](https://github.com/LousyLynx/Infinity-Storage/wiki)
 
 ***
 
